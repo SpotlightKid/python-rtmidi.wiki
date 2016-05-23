@@ -1,10 +1,11 @@
-## Installation on the Raspberry Pi B+
+## Installation on the Raspberry Pi
 
 _For the Raspbian distribution_  
 
     $ sudo apt-get install build-essential
-    $ sudo apt-get install libasound-dev
+    $ sudo apt-get install libasound2-dev or libasound2-dev
     $ sudo apt-get install libjack-dev
+    $ sudo apt-get install python-pip
     $ sudo pip install python-rtmidi
 
 
