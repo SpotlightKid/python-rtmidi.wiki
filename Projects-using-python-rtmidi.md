@@ -1,5 +1,11 @@
 If your software uses python-rtmidi in any way, feel free to list it here. Please provide the name of the project and its URL and optionally a short description.
 
+## DXconvert
+
+http://dxconvert.martintarenskeen.nl/
+
+DX/TXconvert is a file conversion and manipulation toolkit for Yamaha FM synths. It can read 70+ different file formats from 6-op (DX7 etc.) 4-op (FB01, TX81Z, VOPM, etc.) and 2-op FM synths (PSS) and convert them to clean SysEx for the DX7 and 4-op FM synths.
+
 ## Mido
 
 http://mido.readthedocs.org
