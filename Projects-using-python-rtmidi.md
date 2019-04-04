@@ -17,3 +17,9 @@ Mido (MIDI Objects for Python) is a library for working with MIDI messages and p
 https://github.com/velolala/touchosc2midi
 
 Translates MIDI Bridge mode OSC messages of the TouchOSC iOS / Android app into MIDI and vice versa. Uses Mido.
+
+## Open Stage Control
+
+https://openstagecontrol.ammd.net/
+
+Libre and modular OSC / MIDI controller. Uses python-rtmidi as MIDI bridge backend.
