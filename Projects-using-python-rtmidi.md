@@ -23,3 +23,9 @@ Translates MIDI Bridge mode OSC messages of the TouchOSC iOS / Android app into 
 https://openstagecontrol.ammd.net/
 
 Libre and modular OSC / MIDI controller. Uses python-rtmidi as MIDI bridge backend.
+
+## JMMidiBassPedalController
+
+https://github.com/jmeile/JMMidiBassPedalController
+
+This software translates NOTE ON/OFF messages coming from a MIDI foot controller into chords.
