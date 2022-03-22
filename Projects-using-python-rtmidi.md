@@ -29,3 +29,9 @@ Libre and modular OSC / MIDI controller. Uses python-rtmidi as MIDI bridge backe
 https://github.com/jmeile/JMMidiBassPedalController
 
 This software translates NOTE ON/OFF messages coming from a MIDI foot controller into chords.
+
+## AddRoutes
+
+https://github.com/JPfeP/AddRoutes
+
+An Add-on for Blender to allow live interactions using various protocols (MIDI/OSC).
